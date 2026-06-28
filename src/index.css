@@ -1,0 +1,73 @@
+:root {
+  /* light, clean palette — white background with greys */
+  --bg-0: #ffffff;
+  --bg-1: #f6f7f9;
+  --ink: #14161c;
+  --ink-soft: #565a66;
+  --ink-faint: #9aa0ac;
+  --accent: #ff7a3d;
+  --accent-soft: #f06a2c;
+
+  /* glass surfaces on light */
+  --glass-line: rgba(20, 22, 28, 0.08);
+  --glass-grad: linear-gradient(
+    150deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(255, 255, 255, 0.55)
+  );
+  --glass-shadow: 0 10px 30px rgba(20, 22, 28, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --chip-fill: rgba(20, 22, 28, 0.04);
+  --line: rgba(20, 22, 28, 0.14);
+  --panel-grad: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.92),
+    rgba(255, 255, 255, 0.7)
+  );
+  --panel-border: rgba(20, 22, 28, 0.1);
+  --panel-shadow: 0 30px 80px rgba(20, 22, 28, 0.18);
+  --overlay: rgba(246, 247, 249, 0.55);
+
+  /* leap tier colours, graded by distance — slightly deepened for light bg */
+  --tier-1: #1faa83; /* short hop */
+  --tier-2: #e08a16; /* stretch */
+  --tier-3: #d63d72; /* big leap */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: var(--bg-0);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(255, 122, 61, 0.22);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+}
+
+/* thin custom scrollbar inside panels */
+.scroll-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(20, 22, 28, 0.16);
+  border-radius: 999px;
+}
