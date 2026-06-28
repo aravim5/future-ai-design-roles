@@ -13,3 +13,6 @@ yarn-error.log*
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# local claude settings
+.claude/settings.local.json
